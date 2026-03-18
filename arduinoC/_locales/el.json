@@ -1,0 +1,7 @@
+{
+    
+    "soundsens.getSoundDB|block": "Διάβασε το επίπεδο ήχου στο pin [PIN] σε dB",
+	"soundsens.getSoundRaw|block": "Διάβασε το επίπεδο του ήχου στο pin [PIN] (raw 0-1023)",
+	"soundsens.getSoundVolt|block": "Διάβασε το επίπεδο του ήχου στο pin [PIN] σε Volt"
+    
+}
